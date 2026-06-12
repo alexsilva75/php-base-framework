@@ -1,0 +1,15 @@
+{
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Core\\": "core/",
+      "Controllers\\": "app/controllers/",
+      "Models\\": "app/models/",
+      "Repositories\\": "app/repositories/",
+      "Services\\": "app/services/"
+    }
+  },
+  "require": {
+    "twig/twig": "~3.0"
+  }
+}
